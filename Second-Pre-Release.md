@@ -1,5 +1,3 @@
-# Second Pre-Release
-
 ## Account Administration & Document Management
 
 TBD
