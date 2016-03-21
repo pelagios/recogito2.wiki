@@ -1,5 +1,5 @@
-The first pre-release covers technical basics only, and will not yet address image annotation
-beyond fundamental plumbing issues.
+The first pre-release covers technical basics only. I.e. it is mostly concerned with framework
+issues (architecture and project structure, sitemap, URI design, etc.).
 
 ## Account Administration & Document Management
 
