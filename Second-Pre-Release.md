@@ -2,16 +2,16 @@
 
 TBD
 
-## Text Annotation
+### Text Annotation
 
 TBD
 
-## Image Annotation
+### Image Annotation
 
 * Basic in-document search (covering transcriptions on the image, and the names of linked places as
   recorded in the gazetteer)
 
-## Map View
+### Map View
 
 TBD
 
@@ -19,10 +19,10 @@ TBD
 
 TBD
 
-## Document Data Download
+### Document Data Download
 
 TBD
 
-## Sharing & Collaboration
+### Sharing & Collaboration
 
 TBD
