@@ -3,7 +3,7 @@ beyond fundamental plumbing issues.
 
 ## Account Administration & Document Management
 
-* Creating an account __DONE__
+* Account creation __DONE__
 * Editing account settings: full name & password change
 * Public profile page
 * Index of personal documents __IN PROGRESS__
