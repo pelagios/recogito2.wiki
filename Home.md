@@ -1,8 +1,9 @@
 # Recogito 2 Feature Roadmap
 
-The roadmap document is divided into three phases: [[first pre-release|FirstPreRelease]], second, pre-release,
-release. For each (pre-)release, we sub-divide the roadmap along thematic categories (roughly
-corresponding to Recogito's site map):
+The roadmap document is divided into three phases: [[first pre-release|FirstPreRelease]],
+[[second pre-release|SecondPreRelease]] and [[release|Release]]. For each (pre-)release, we
+sub-divide the roadmap along thematic categories (roughly corresponding to the Recogito
+site map):
 
 * __Account Administration & Document Management.__ Covers everything related to the personal
   profile page, document index, and document metadata editing.
