@@ -1,5 +1,3 @@
-# First Pre-Release
-
 The first pre-release covers technical basics only, and will not yet address image annotation
 beyond fundamental plumbing issues.
 
