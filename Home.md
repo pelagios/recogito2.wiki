@@ -1,29 +1,23 @@
 # Recogito 2 Feature Roadmap
 
-## Account Administration & Document Management
+The roadmap document is divided into three phases: first pre-release, second, pre-release,
+release. For each (pre-)release, we sub-divide the roadmap along thematic categories (roughly
+corresponding to Recogito's site map):
 
-[...]
+* __Account Administration & Document Management.__ Covers everything related to the personal
+  profile page, document index, and document metadata editing.
 
-## Text Annotation
+* __Text Annotation.__ Features of the text annotation view.
 
-[...]
+* __Image Annotation.__ Features of the image annotation view.
 
-## Image Annotation
+* __Map View.__ Features of the (public and private) map view, where one document can be viewed
+  and searched spatially.
 
-[...]
+* __Document Stats.__ Covers everything related to document annotation and activity analytics.
 
-## Map View
+* __Document Data Download.__ Features for downloading annotation data, documents, etc. in
+  different formats.
 
-[...]
-
-## Document Stats
-
-[...]
-
-## Document Data Download
-
-[...]
-
-## Sharing & Collaboration
-
-[...]
+* __Sharing & Collaboration.__ Features related to access policy configuration and document
+  sharing.
