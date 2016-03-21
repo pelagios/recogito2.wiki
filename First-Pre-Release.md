@@ -1,5 +1,6 @@
 The first pre-release covers technical basics only. I.e. it is mostly concerned with framework
-issues (architecture and project structure, sitemap, URI design, etc.).
+issues (architecture and project structure, sitemap, URI design, etc.) which are not explicitly
+listed below.
 
 ## Account Administration & Document Management
 
