@@ -1,10 +1,12 @@
+The feature plan for the second pre-release is work in progress.
+
 ## Account Administration & Document Management
 
 TBD
 
-## Text Annotation
+## Structure Data Annotation
 
-TBD
+* Support for CSV tabular data upload
 
 ## Image Annotation
 

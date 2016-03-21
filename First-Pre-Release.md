@@ -9,6 +9,8 @@ beyond fundamental plumbing issues.
 * Index of personal documents __IN PROGRESS__
 * Document upload wizard graphical design __DONE__
 * Upload of documents: plain-text and images __IN PROGRESS__
+* Ingest processing pipeline: Named Entity Recognition, image tiling __DONE__
+* Versioning model for annotations
 
 ## Text Annotation
 
@@ -41,4 +43,5 @@ Beyond scope for pre-release 1.
 ## Sharing & Collaboration
 
 * Basic sharing policy framework __IN PROGRESS__
-* Forming Teams on Recogito, along similar model as GitHub organizations
+* Forming Teams on Recogito, along similar model as GitHub organizations (referred to in the
+  project plan as _Multitenancy_).

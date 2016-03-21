@@ -1,4 +1,4 @@
-# Release
+The feature plan for the release is work in progress.
 
 ## Account Administration & Document Management
 
@@ -6,7 +6,7 @@ TBD
 
 ## Text Annotation
 
-TBD
+* Support for TEI/XML
 
 ## Image Annotation
 
