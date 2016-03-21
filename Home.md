@@ -1,7 +1,7 @@
 # Recogito 2 Feature Roadmap
 
-The roadmap document is divided into three phases: [[first pre-release|FirstPreRelease]],
-[[second pre-release|SecondPreRelease]] and [[release|Release]]. For each (pre-)release, we
+The roadmap document is divided into three phases: [[first pre-release|First-Pre-Release]],
+[[second pre-release|Second-Pre-Release]] and [[release|Release]]. For each (pre-)release, we
 sub-divide the roadmap along thematic categories (roughly corresponding to the Recogito
 site map):
 
