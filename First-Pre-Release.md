@@ -20,6 +20,7 @@ listed below.
 * Restoring selections from stored annotations __DONE__
 * Text annotation popup: creating commentary annotations
 * Text annotation popup: creating place, person and freetext tags
+* Freetext tagging: provide list of previously used tags for quick-select
 * Quick annotation modes - place and person __IN PROGRESS__
 * Toggling annotation color scheme from "by type" to "by verification status"
 
