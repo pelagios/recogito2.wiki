@@ -4,7 +4,12 @@ The feature plan for the second pre-release is work in progress.
 
 TBD
 
-## Structure Data Annotation
+## Text Annotation
+
+* Basic in-document search (covering toponyms verbatim and names of linked places as recorded
+  in the gazetteer)
+
+## Tabular Data Annotation
 
 * Support for CSV tabular data upload
 
