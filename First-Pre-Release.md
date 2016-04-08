@@ -9,7 +9,7 @@ listed below.
 * Public profile page
 * Index of personal documents __IN PROGRESS__
 * Document upload wizard graphical design __DONE__
-* Upload of documents: plain-text and images __IN PROGRESS__
+* Upload of documents: plain-text and images __DONE__
 * Ingest processing pipeline: Named Entity Recognition, image tiling __DONE__
 * Versioning model for annotations
 
