@@ -32,7 +32,7 @@ listed below.
 ## Map View
 
 * Basic gazetteer index integration __IN PROGRESS__
-* Basic gazetteer search functionality (for testing - outside Recogito UI)
+* Basic gazetteer search functionality (for testing - outside Recogito UI) __IN PROGRESS__
 
 ## Document Stats
 
