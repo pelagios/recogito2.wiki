@@ -9,7 +9,7 @@ A few things to take care of when configurating NGINX as a reverse proxy.
 
 Example site configuration:
 
-```json
+```
 server {
     listen 80;
     client_max_body_size 500M;
