@@ -1,5 +1,3 @@
-# NGINX Configuration
-
 When using NGINX as a reverse proxy, there are a few extra things to take care of:
 
 1. Extend the file upload limit, as the default seems to be 1MB (!)
