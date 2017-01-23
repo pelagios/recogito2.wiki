@@ -1,3 +1,5 @@
+For load balancing, configure an _upstream module_ and reference it in the server configuration block, like so:
+
 ```
 http {
   upstream recogito {
