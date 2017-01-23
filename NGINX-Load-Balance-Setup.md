@@ -14,14 +14,16 @@ server {
 }
 ```
 
+A more concrete example is below:
+
 ```
 http {
   upstream recogito {
     ip_hash;
     zone recogito 64k;
-    server 127.0.0.1:8000 max_fails=3 fail_timeout=30s;
-    server 127.0.0.1:8001 max_fails=3 fail_timeout=30s;
-    server 127.0.0.1:8002 max_fails=3 fail_timeout=30s;
+    server 127.0.0.1:8000 max_fails=3 fail_timeout=15s;
+    server 127.0.0.1:8001 max_fails=3 fail_timeout=15s;
+    server 127.0.0.1:8002 max_fails=3 fail_timeout=15s;
     sticky cookie recogcookie expires=1h;
     queue 100  timeout=70;
   }
