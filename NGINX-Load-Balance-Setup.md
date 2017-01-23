@@ -38,3 +38,9 @@ http {
   }
 }
 ```
+
+More info at:
+
+* [http://nginx.org/en/docs/http/load_balancing.html](http://nginx.org/en/docs/http/load_balancing.html)
+* [http://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-load-balancing](https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-load-balancing)
+* [http://www.nginx.com/resources/admin-guide/load-balancer/](https://www.nginx.com/resources/admin-guide/load-balancer/)
