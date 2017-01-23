@@ -1,6 +1,20 @@
 For load balancing, configure an _upstream module_ and reference it in the server configuration block, like so:
 
 ```
+upstream recogito {
+  server 127.0.0.1:9003;
+  server 127.0.0.1:9004;
+  server 127.0.0.1:9005;
+}
+
+server {
+  location / {
+    proxy_pass http://recogito;
+  }
+}
+```
+
+```
 http {
   upstream recogito {
     ip_hash;
