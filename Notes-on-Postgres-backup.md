@@ -12,4 +12,6 @@ Then we can run `pg_dump` from the command line like so:
 pg_dump --username=backup recogito > backup.sql
 ```
 
-Since we want to use this for unattended scheduled backups, we need to get around the password prompt.
+Since we want to use this for unattended scheduled backups, we need to get around the password prompt. This can be done by placing a .pgpass file in the home directory.
+
+https://www.postgresql.org/docs/current/static/libpq-pgpass.html
