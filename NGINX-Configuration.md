@@ -21,6 +21,8 @@ server {
     server_name recogito.pelagios.org;
     client_max_body_size 200m;
 
+    error_page 502 503 504 = @maintenance;
+
     location / {
         proxy_http_version 1.1;
 
@@ -30,6 +32,11 @@ server {
         proxy_set_header   X-Forwarded-Proto $scheme;
 
         proxy_pass http://127.0.0.1:9003;
+    }
+    
+    location @maintenance {
+        root /var/www/html;
+        try_files $uri /50x.html =502;
     }
 
 }
