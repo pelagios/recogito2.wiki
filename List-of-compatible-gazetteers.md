@@ -4,4 +4,4 @@ Out of the box, Recogito supports upload of gazetteer data dumps in the [Pelagio
 
 - [Vici.org](https://vici.org/). RDF/XML file at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf)
 
-- [China Historical GIS]()
+- [China Historical GIS](http://maps.cga.harvard.edu/chgis/). Zipped RDF/Turtle file at [http://github.com/vajlex/tgaz/tree/master/data/rdf](http://github.com/vajlex/tgaz/tree/master/data/rdf)
