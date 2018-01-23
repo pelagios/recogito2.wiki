@@ -28,6 +28,9 @@ The new schema introduces three major breaking changes:
   - __close_matches__ and __exact_matches__ is replaced by a generic __links__ field, which contains a list
     of objects of the form `{ "uri": "http://www.example.com/entity/1", "link_type": "closeMatch" }`
 
+## Migrating Indices
+
+The removal of GeoTags means that migrating annotations between indexes requires more than just a simple conversion. Migrating an annotation requires an index lookup for every __bodies.uri__ field, in order to obtain the referenced entity's __union_id__.
 
 
 
