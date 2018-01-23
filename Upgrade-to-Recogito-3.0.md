@@ -7,5 +7,12 @@ Simply fire up Recogito 3.0 with an empty ElasticSearch. The schema will be init
 * __contribution__
 * __visit__
 
+The new schema introduces three major breaking changes:
+* in the __annotation__ type, __bodies__ used to have a __uri__ field, storing the URI of the place as a 
+  string. In v3.0, the __uri__ field is replaced with a __reference__ field. This field stores a nested 
+  object, with a __uri__ field and, optionally, a __union_id__ field, storing the union UUID of the entity 
+  in Recogito, if it is indexed.
+* the __geotag__ type has been dropped
+
 
 
