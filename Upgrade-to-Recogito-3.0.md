@@ -30,7 +30,14 @@ The new schema introduces three major breaking changes:
 
 ## Migrating Indices
 
-The removal of __geo_tag__ means that migrating annotations between index versions requires more than just a simple conversion. Migrating an annotation requires an index lookup for every __bodies.uri__ field, in order to obtain the referenced entity's __union_id__.
+Because of the removal of __geo_tag__, migrating annotations between index versions requires more than just a simple conversion. For every annotation body, we need to query the index with the __bodies.uri__ field, in order to obtain the referenced entity's __union_id__. Recogito 3.0 includes a utility to perform this migration. The other index types need to migrated manually:
+
+1. __contribution__ and __visit__ must be reindexed using ElasticSearch standard
+  [reindex API](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/docs-reindex.html)
+
+2. the __entity__ index must be rebuilt from scratch, by importing gazetters via the Recogito admin UI
+
+3. 
 
 
 
