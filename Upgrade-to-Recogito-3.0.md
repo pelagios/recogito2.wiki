@@ -30,7 +30,7 @@ The new schema introduces three major breaking changes:
 
 ## Migrating Indices
 
-The removal of GeoTags means that migrating annotations between indexes requires more than just a simple conversion. Migrating an annotation requires an index lookup for every __bodies.uri__ field, in order to obtain the referenced entity's __union_id__.
+The removal of __geo_tag__ records means that migrating annotations between index versions requires more than just a simple conversion. Migrating an annotation requires an index lookup for every __bodies.uri__ field, in order to obtain the referenced entity's __union_id__.
 
 
 
