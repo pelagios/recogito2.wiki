@@ -1,6 +1,6 @@
 Recogito v3.0 introduces breaking changes to the system architecture and data model. This guide documents the changes, and the steps needed to upgrade the index (ElasticSearch 5.6.5) from Recogito v2.2 to v3.0.
 
-### Data model changes
+## Data model changes
 
 The following index types remain identical to Recogito v2.2:
 * __annotation_history__
