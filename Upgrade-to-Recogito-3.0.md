@@ -3,6 +3,7 @@ Recogito v3.0 introduces breaking changes to the system architecture and data mo
 ### Step 1. Prepare a blank index with the new schema
 
 Simply fire up Recogito 3.0 with an empty ElasticSearch. The schema will be initialized on first start. The following index types remain identical to Recogito v2.2:
+* __annotation_history__
 * __contribution__
 * __visit__
 
