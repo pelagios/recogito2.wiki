@@ -28,7 +28,7 @@ The new schema introduces three major breaking changes:
   - __close_matches__ and __exact_matches__ is replaced by a generic __links__ field, which contains a list
     of objects of the form `{ "uri": "http://www.example.com/entity/1", "link_type": "closeMatch" }`
 
-## Migrating Indices
+## Migrating indices
 
 Because of the removal of __geo_tag__, migrating annotations between index versions requires more than just a simple conversion. For every annotation body, we need to query the index with the __bodies.uri__ field, in order to obtain the referenced entity's __union_id__. Recogito 3.0 includes a utility to perform this migration. The other index types need to migrated manually:
 
