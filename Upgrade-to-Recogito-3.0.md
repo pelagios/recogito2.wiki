@@ -13,7 +13,22 @@ The new schema introduces three major breaking changes:
   object, with a __uri__ field and, optionally, a __union_id__ field, containing the union UUID of the entity,
   if it is indexed in Recogito.
 * the __geotag__ type has been dropped.
-* the __place__ type is superseded by a generic __entity__ type.
+* the __place__ type is superseded by a generic __entity__ type. Compared to v2.2, __entity__ introduces 
+  the following changes:
+  - for clarity, __id__ is replaced by __union_id__
+  - an additional __entity_type__ field (__PLACE__, __PERSON__, etc.)
+  - a __title__ field at the top level
+  - a stored __bbox__ geo_shape field
+  - for conflated records, __source_gazetteer__ is replaced by __source_authority__ (expects a URI identifier)
+  - for consistency, __last_sync_at__ is replaced by __last_synced_at
+  - an added __country_code__ field for records
+  - __place_types__ is replaced by __subjects__
+  - an added __priority__ field (type long) to hold numeric weight/importance/etc. score, e.g. a place
+    population count
+  - __close_matches__ and __exact_matches is replaced by a generic __links__ field, which contains a list
+    of objects of the form `{ "uri": "http://www.example.com/entity/1", "link_type": "closeMatch" }`
+
+
 
 
 
