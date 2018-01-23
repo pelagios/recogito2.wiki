@@ -25,7 +25,7 @@ The new schema introduces three major breaking changes:
   - __place_types__ is replaced by __subjects__
   - an added __priority__ field (type long) to hold numeric weight/importance/etc. score, e.g. a place
     population count
-  - __close_matches__ and __exact_matches is replaced by a generic __links__ field, which contains a list
+  - __close_matches__ and __exact_matches__ is replaced by a generic __links__ field, which contains a list
     of objects of the form `{ "uri": "http://www.example.com/entity/1", "link_type": "closeMatch" }`
 
 
