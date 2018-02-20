@@ -1,4 +1,6 @@
-In order to use geo-annotation functionality, import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Note that you need to be logged in as a user with administrator privileges to access this page, e.g. the initial 'recogito' user.
+In order to use geo-annotation functionality, import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). You need to be logged in as a user with administrator privileges to access this page, e.g. the initial 'recogito' user.
+
+___Note:__ importing a gazetteer can take a while, and the admininstration pages are work in progress. There is no progress tracking or fancy functionality there yet (bear with us). For the time being, you can track progress by querying Recogito's JSON Place API at [http://localhost:9000/api/place/search?q=*](http://localhost:9000/api/place/search?q=*&pretty=true)_
 
 ### Where to find gazetteer data files
 
@@ -16,10 +18,4 @@ with Recogito:
 - A package based on the __[Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)__ is available [here](https://github.com/pelagios/recogito2-places-pleiades). The package is built from Pleiades' nightly data dumps, but includes a few modifications specifically for use with Recogito (such as additional polygon region geometries).
 
 - A package built from a subset of __[GeoNames](http://www.geonames.org/)__ is available [here](https://github.com/pelagios/recogito2-places-geonames).
-
-
-* __WARNING__ the admin pages are work in progress. Don't expect any fancy functionality or styling
-  there yet! Importing gazetteers can take a while, and there is no progress display yet. Bear with
-  us. You can track progress through Recogito's JSON Place API at [http://localhost:9000/api/place/search?q=*&pretty=true](http://localhost:9000/api/place/search?q=*&pretty=true)
-* It's not possible to upload controlled vocabularies for persons, periods or events yet.
 
