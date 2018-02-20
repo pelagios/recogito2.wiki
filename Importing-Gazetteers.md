@@ -19,3 +19,5 @@ with Recogito:
 
 - A package built from a subset of __[GeoNames](http://www.geonames.org/)__ is available [here](https://github.com/pelagios/recogito2-places-geonames).
 
+Check back occasionally on this page for updates or new gazetteer packages - or [contact us](mailto:commons@pelagios.org) if you want to make your own gazetteer available for use with Recogito.
+
