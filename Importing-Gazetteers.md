@@ -4,7 +4,7 @@ In order to use geo-annotation functionality, you need to import one or more __g
 
 - __[Vici.org](https://vici.org/)__. An up-to-date data file is maintained at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf).
 
-- [China Historical GIS](http://maps.cga.harvard.edu/chgis/). A zipped file is available at [http://github.com/vajlex/tgaz/tree/master/data/rdf](http://github.com/vajlex/tgaz/tree/master/data/rdf). Unzip this file before uploading to Recogito.
+- __[China Historical GIS](http://maps.cga.harvard.edu/chgis/)__. A zipped file is available at [http://github.com/vajlex/tgaz/tree/master/data/rdf](http://github.com/vajlex/tgaz/tree/master/data/rdf). Unzip this file before uploading to Recogito.
 
 --- Work in progress ---
 
