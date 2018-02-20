@@ -1,10 +1,10 @@
 In order to use geo-annotation functionality, you need to import one or more __gazetteers__. Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers are available in this format :
 
-- [Digital Atlas of the Roman Empire](http://dare.ht.lu.se/). An up-to-date data file is hosted at [http://dare.ht.lu.se/export_pelagios3.ttl.gz](http://dare.ht.lu.se/export_pelagios3.ttl.gz) (For convenience, a snapshot of this file, taken on February 2018 is also included in the `/gazetteers` folder of the Recogito repository.)
+- __[Digital Atlas of the Roman Empire](http://dare.ht.lu.se/)__. An up-to-date data file is maintained at [http://dare.ht.lu.se/export_pelagios3.ttl.gz](http://dare.ht.lu.se/export_pelagios3.ttl.gz) (For convenience, you can also find a snapshot of this file from February 2018 in the `/gazetteers` folder of this repository.) 
 
-- [Vici.org](https://vici.org/). RDF/XML file at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf)
+- __[Vici.org](https://vici.org/)__. An up-to-date data file is maintained at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf).
 
-- [China Historical GIS](http://maps.cga.harvard.edu/chgis/). Zipped RDF/Turtle file at [http://github.com/vajlex/tgaz/tree/master/data/rdf](http://github.com/vajlex/tgaz/tree/master/data/rdf)
+- [China Historical GIS](http://maps.cga.harvard.edu/chgis/). A zipped file is available at [http://github.com/vajlex/tgaz/tree/master/data/rdf](http://github.com/vajlex/tgaz/tree/master/data/rdf). Unzip this file before uploading to Recogito.
 
 --- Work in progress ---
 
