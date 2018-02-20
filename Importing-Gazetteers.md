@@ -1,8 +1,8 @@
 In order to use geo-annotation functionality, import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Note that you need to be logged in as a user with administrator privileges, e.g. the initial 'recogito' user.
 
-### Where to find gazetteers
+### Where to find gazetteer data files
 
-Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers are available in this format :
+Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers make their data available in this format :
 
 - __[Digital Atlas of the Roman Empire](http://dare.ht.lu.se/)__. An up-to-date data file is maintained at [http://dare.ht.lu.se/export_pelagios3.ttl.gz](http://dare.ht.lu.se/export_pelagios3.ttl.gz) (For convenience, you can also find a snapshot of this file from February 2018 in the `/gazetteers` folder of this repository.) 
 
