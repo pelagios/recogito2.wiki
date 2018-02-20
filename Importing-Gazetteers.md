@@ -10,9 +10,10 @@ Recogito supports upload of data files conforming to the [Pelagios Gazetteer Int
 
 - __[China Historical GIS](http://maps.cga.harvard.edu/chgis/)__. A zipped file is available at [http://github.com/vajlex/tgaz/tree/master/data/rdf](http://github.com/vajlex/tgaz/tree/master/data/rdf). Unzip this file before uploading to Recogito.
 
---- Work in progress ---
+In addition, we are maintaining a number of custom-built __gazetteer packages__ that are also compatible
+with Recogito:
 
-In addition, Recogito has specific 
+- A package based on the __[Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)__ is available [here](https://github.com/pelagios/recogito2-places-pleiades). The package is built from Pleiades' nightly data dumps, but includes a few modifications specifically for use with Recogito (such as additional polygon region geometries).
 
 
 * __WARNING__ the admin pages are work in progress. Don't expect any fancy functionality or styling
