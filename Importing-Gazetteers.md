@@ -1,6 +1,6 @@
-In order to use geo-annotation functionality, you need to import one or more __gazetteers__.
+In order to use geo-annotation functionality, import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Note that you need to be logged in as a user with administrator privileges, e.g. the initial 'recogito' user.
 
-## Where to find gazetteers
+### Where to find gazetteers
 
 Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers are available in this format :
 
@@ -14,9 +14,7 @@ Recogito supports upload of data files conforming to the [Pelagios Gazetteer Int
 
 In addition, Recogito has specific 
 
-* You can import this gazetteer to Recogito on the Gazetteer Administration page at
-  [http://localhost:9000/admin/gazetteers](http://localhost:9000/admin/gazetteers). Note that you
-  need to be logged in with a user that has administrator privileges (e.g. the default 'recogito').
+
 * __WARNING__ the admin pages are work in progress. Don't expect any fancy functionality or styling
   there yet! Importing gazetteers can take a while, and there is no progress display yet. Bear with
   us. You can track progress through Recogito's JSON Place API at [http://localhost:9000/api/place/search?q=*&pretty=true](http://localhost:9000/api/place/search?q=*&pretty=true)
