@@ -1,4 +1,8 @@
-In order to use geo-annotation functionality, you need to import one or more __gazetteers__. Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers are available in this format :
+In order to use geo-annotation functionality, you need to import one or more __gazetteers__.
+
+## Where to find gazetteers
+
+Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers are available in this format :
 
 - __[Digital Atlas of the Roman Empire](http://dare.ht.lu.se/)__. An up-to-date data file is maintained at [http://dare.ht.lu.se/export_pelagios3.ttl.gz](http://dare.ht.lu.se/export_pelagios3.ttl.gz) (For convenience, you can also find a snapshot of this file from February 2018 in the `/gazetteers` folder of this repository.) 
 
