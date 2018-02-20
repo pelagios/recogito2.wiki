@@ -2,7 +2,7 @@ In order to use geo-annotation functionality, you need to import one or more gaz
 
 ___Note:__ importing a gazetteer can take a while, and the admininstration pages are work in progress. There is no progress tracking or fancy functionality there yet (bear with us). For the time being, you can track progress by querying Recogito's JSON Place API at [http://localhost:9000/api/place/search?q=*](http://localhost:9000/api/place/search?q=*&pretty=true)_
 
-### Where to find gazetteer data files
+## Where to find gazetteer data files
 
 Recogito supports upload of data files conforming to the [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). At the moment, the following gazetteers make their data available in this format :
 
