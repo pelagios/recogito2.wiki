@@ -1,4 +1,4 @@
-In order to use geo-annotation functionality, import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Note that you need to be logged in as a user with administrator privileges, e.g. the initial 'recogito' user.
+In order to use geo-annotation functionality, import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Note that you need to be logged in as a user with administrator privileges to access this page, e.g. the initial 'recogito' user.
 
 ### Where to find gazetteer data files
 
