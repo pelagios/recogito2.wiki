@@ -15,7 +15,7 @@ with Recogito:
 
 - A package based on the __[Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)__ is available [here](https://github.com/pelagios/recogito2-places-pleiades). The package is built from Pleiades' nightly data dumps, but includes a few modifications specifically for use with Recogito (such as additional polygon region geometries).
 
-- A package built from a subset of [GeoNames](http://www.geonames.org/) is available __[here](https://github.com/pelagios/recogito2-places-geonames)__.
+- A package built from a subset of __[GeoNames](http://www.geonames.org/)__ is available __[here](https://github.com/pelagios/recogito2-places-geonames)__.
 
 
 * __WARNING__ the admin pages are work in progress. Don't expect any fancy functionality or styling
