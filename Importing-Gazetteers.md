@@ -1,4 +1,4 @@
-In order to make full use of Recogito's geo-annotation functionality, you need to import one or more gazetteers. Out of the box, Recogito supports upload of data dumps conforming to the RDF-based [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). 
+In order to use of Recogito's geo-annotation functionality, you need to import one or more gazetteers. Out of the box, Recogito supports upload of data dumps conforming to the RDF-based [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). 
 
 At the moment, the following gazetteers offer their data form download in this format :
 
