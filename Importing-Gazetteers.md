@@ -1,4 +1,4 @@
-In order to use geo-annotation functionality, you need to import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Logd in as a user with administrator privileges to access this page, e.g. the initial 'recogito' user.
+In order to use geo-annotation functionality, you need to import one or more gazetteers via the __gazetteer administration page__. The page is located at [/admin/gazetteers](http://localhost:9000/admin/gazetteers). Log in as a user with administrator privileges to access this page, e.g. the initial 'recogito' user.
 
 ___Note:__ importing a gazetteer can take a while, and the admininstration pages are work in progress. There is no progress tracking or fancy functionality there yet (bear with us). For the time being, you can track progress by querying Recogito's JSON Place API at [http://localhost:9000/api/place/search?q=*](http://localhost:9000/api/place/search?q=*&pretty=true)_
 
