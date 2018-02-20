@@ -1,6 +1,6 @@
-In order to use of Recogito's geo-annotation functionality, you need to import one or more gazetteers. Out of the box, Recogito supports upload of data dumps conforming to the RDF-based [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). 
+In order to use geo-annotation functionality in Recogito, you need to import one or more __gazetteers__. Recogito supports upload of data dumps conforming to the RDF-based [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format). 
 
-At the moment, the following gazetteers offer their data form download in this format :
+At the moment, the following gazetteers offer their data for download in this format :
 
 - [Digital Atlas of the Roman Empire](http://dare.ht.lu.se/). Compressed RDF/Turtle file at [http://dare.ht.lu.se/export_pelagios3.ttl.gz](http://dare.ht.lu.se/export_pelagios3.ttl.gz) (For convenience, a snapshot from February 2018 is included in the `/gazetteers` folder of this repository.)
 
