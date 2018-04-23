@@ -35,6 +35,10 @@ server {
     }
     
     location @maintenance {
+        expires 0;
+        add_header Pragma "no-cache";
+        add_header Cache-Control "no-cache, no-store, must-revalidate";
+
         root /var/www/html;
         try_files $uri /50x.html =502;
     }
