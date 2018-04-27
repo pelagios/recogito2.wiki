@@ -1,8 +1,10 @@
-[...todo ...]
+If you want to contribute to the development of Recogito, contributing to the translation of the user interface is the easiest way to get involved!
 
-Language files for Recogito reside in two different areas. This is due to a technical distinction between server-generated pages and client-side code (which require different translation mechanisms).
+User interface translation works based on __language files__. These are lists of labels that Recogito inserts into user interface components, based on a user's language setting. 
 
-In both cases, there is are one or more __language files__ that contain all the user interface labels. When implementing a new translation, we create new language files, filled with the default English labels. 
+Adding support for a new language works by adding a set of corresponding language files. We usually create those pre-filled with the default English labels, and then start to translate them. 
+
+__If you want to help:__  language files for Recogito reside in two different areas. That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms.
 
 UI labels for (server-rendered) page components are here:
 
