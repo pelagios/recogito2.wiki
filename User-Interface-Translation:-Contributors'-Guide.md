@@ -8,7 +8,7 @@ When adding support for a new language, we usually create template files, pre-fi
 
 Recogito is under active development. As we extend functionality, new user interface components get added. So even if there's nothing to do in the language(s) of your choice at the moment, there might be later. We greatly appreciate any contribution, no matter how big or small!
 
-### UI labels for server-rendered page components
+## UI labels for server-rendered page components
 
 Language resource files reside in two different different areas. That's due to a technical distinction between server-generated pages and client-side code, which require different translation approaches. The labels for server-generated pages reside in a single resource file per language.
 
@@ -25,7 +25,7 @@ Language resource files reside in two different different areas. That's due to a
 |Spanish|[conf/messages.es](https://github.com/pelagios/recogito2/blob/master/conf/messages.es)|in progress|
 |Turkish|[conf/messages.tr](https://github.com/pelagios/recogito2/blob/master/conf/messages.tr)|in progress|
 
-### UI labels for client-side widgets
+## UI labels for client-side widgets
 
 Labels for client-side widgets are organized in a different way, according to the component hierarchy of the user interface. Example:
 
