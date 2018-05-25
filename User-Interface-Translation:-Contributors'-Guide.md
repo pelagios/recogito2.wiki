@@ -25,6 +25,19 @@ Language resource files reside in two different different areas. That's due to a
 |Spanish|[conf/messages.es](https://github.com/pelagios/recogito2/blob/master/conf/messages.es)|in progress|
 |Turkish|[conf/messages.tr](https://github.com/pelagios/recogito2/blob/master/conf/messages.tr)|in progress|
 
-### UI labels for (client-side) widgets
+### UI labels for client-side widgets
 
-[...todo...]
+|Language  |Resource File Folder | Status |
+|----------|---------------------|--------|
+|Dutch|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
+|Farsi|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|French|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|German|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Greek|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Hebrew|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Italian|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Japanese|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Spanish|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
+|Turkish|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+
+
