@@ -10,7 +10,7 @@ Recogito is under active development. As we extend functionality, new user inter
 
 ### UI labels for server-rendered page components
 
-Language resource files reside in two different different areas. That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms. The labels related to server-generated pages reside in a single resource file per language.
+Language resource files reside in two different different areas. That's due to a technical distinction between server-generated pages and client-side code, which require different translation approaches. The labels related to server-generated pages reside in a single resource file per language.
 
 |Language  |Resource File | Status |
 |----------|--------------|--------|
