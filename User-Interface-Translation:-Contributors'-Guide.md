@@ -6,23 +6,24 @@ When adding support for a new language, we usually create template files, pre-fi
 * Add or edit language resource files in your fork
 * [Issue a pull request](https://help.github.com/articles/creating-a-pull-request/), so we can merge your additions back into the main repository.
 
-Language resource files reside in two different different areas. (That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms.)
+Recogito is under active development. As we extend functionality, new user interface components get added. So even if there's nothing to do in the language(s) of your choice at the moment, there might be later. We greatly appreciate any contribution, no matter how large or small.
 
 ### UI labels for server-rendered page components
 
+Language resource files reside in two different different areas. That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms. The labels related to server-generated pages reside in a single resource file per language.
+
 |Language  |Resource File | Status |
 |----------|--------------|--------|
-|Dutch     |[conf/messages.nl](https://github.com/pelagios/recogito2/blob/master/conf/messages.nl)|only minor gaps (as we extent UI over time, adding new labels) |
-
-
-- [Farsi](https://github.com/pelagios/recogito2/blob/master/conf/messages.fa)
-- [French](https://github.com/pelagios/recogito2/blob/master/conf/messages.fr)
-- [German](https://github.com/pelagios/recogito2/blob/master/conf/messages.de)
-- [Greek](https://github.com/pelagios/recogito2/blob/master/conf/messages.el)
-- [Hebrew](https://github.com/pelagios/recogito2/blob/master/conf/messages.he)
-- [Italia](https://github.com/pelagios/recogito2/blob/master/conf/messages.it)
-- [Spanish](https://github.com/pelagios/recogito2/blob/master/conf/messages.es)
-- [Turkish](https://github.com/pelagios/recogito2/blob/master/conf/messages.tr)
+|Dutch|[conf/messages.nl](https://github.com/pelagios/recogito2/blob/master/conf/messages.nl)|minor gaps only|
+|Farsi|[conf/messages.fa](https://github.com/pelagios/recogito2/blob/master/conf/messages.fa)|minor gaps only|
+|French|[conf/messages.fr](https://github.com/pelagios/recogito2/blob/master/conf/messages.fr)|minor gaps only|
+|German|[conf/messages.de](https://github.com/pelagios/recogito2/blob/master/conf/messages.de)|minor gaps only|
+|Greek|[conf/messages.el](https://github.com/pelagios/recogito2/blob/master/conf/messages.el)|minor gaps only|
+|Hebrew|[conf/messages.he](https://github.com/pelagios/recogito2/blob/master/conf/messages.he)|in progress|
+|Italian|[conf/messages.it](https://github.com/pelagios/recogito2/blob/master/conf/messages.it)|minor gaps only|
+|Japanese|[conf/messages.ja](https://github.com/pelagios/recogito2/blob/master/conf/messages.it)|minor gaps only|
+|Spanish|[conf/messages.es](https://github.com/pelagios/recogito2/blob/master/conf/messages.es)|in progress|
+|Turkish|[conf/messages.tr](https://github.com/pelagios/recogito2/blob/master/conf/messages.tr)|in progress|
 
 ### UI labels for (client-side) widgets
 
