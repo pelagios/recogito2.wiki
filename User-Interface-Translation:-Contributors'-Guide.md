@@ -6,7 +6,7 @@ When adding support for a new language, we usually create template files, pre-fi
 * Add or edit language resource files in your fork
 * [Issue a pull request](https://help.github.com/articles/creating-a-pull-request/), so we can merge your additions back into the main repository.
 
-Recogito is under active development. As we extend functionality, new user interface components get added. So even if there's nothing to do in the language(s) of your choice at the moment, there might be later. We greatly appreciate any contribution, no matter how large or small.
+Recogito is under active development. As we extend functionality, new user interface components get added. So even if there's nothing to do in the language(s) of your choice at the moment, there might be later. We greatly appreciate any contribution, no matter how big or small!
 
 ### UI labels for server-rendered page components
 
