@@ -1,12 +1,10 @@
-If you want to contribute to the development of Recogito, contributing to the translation of the user interface is the easiest way to get involved!
+The Recogito user interface is available in different languages. Translations are based on __language resource files__. These are lists of labels that Recogito inserts into UI components, according to users' browser settings. 
 
-User interface translation works based on __language files__. These are lists of labels that Recogito inserts into user interface components, based on a user's language setting. 
+When adding support for a new language, we usually create template files, pre-filled with the English labels, and then start to translate them. __If you want to help__ add support for a new translation, or fill gaps in an existing one, contributing via GitHub is easy!
 
-Adding support for a new language works by adding a set of corresponding language files. We usually create those pre-filled with the default English labels, and then start to translate them. 
+Language resource files reside in two different different areas. (That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms.)
 
-__If you want to help:__  language files for Recogito reside in two different areas. That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms.
-
-UI labels for (server-rendered) page components are here:
+### UI labels for (server-rendered) page components
 
 - [Dutch](https://github.com/pelagios/recogito2/blob/master/conf/messages.nl)
 - [Farsi](https://github.com/pelagios/recogito2/blob/master/conf/messages.fa)
@@ -18,6 +16,6 @@ UI labels for (server-rendered) page components are here:
 - [Spanish](https://github.com/pelagios/recogito2/blob/master/conf/messages.es)
 - [Turkish](https://github.com/pelagios/recogito2/blob/master/conf/messages.tr)
 
-UI labels for (client-side) widgets are here:
+### UI labels for (client-side) widgets
 
 [...todo...]
