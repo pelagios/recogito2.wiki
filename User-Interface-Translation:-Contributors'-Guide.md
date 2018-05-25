@@ -29,7 +29,7 @@ Language resource files reside in two different different areas. That's due to a
 
 Labels for client-side widgets are organized in a different way, according to the component hierarchy of the user interface.
 
-- The root folder for client-side language resources is [app/assets/javascripts/common/i18n](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n)
+- The root folder for client-side language resource files is [app/assets/javascripts/common/i18n](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n)
 - Within that folder you find (nested) subfolders for Recogito's different areas. E.g. [document/annotation/nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) for the annotation area. The last `nls` folder in the path is (by convention of the framework we are using) the folder which holds the resource files. 
 
 by ISO language code. Within those folders, there are resource files, one for each specific component.
