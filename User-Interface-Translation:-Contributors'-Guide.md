@@ -27,15 +27,18 @@ Language resource files reside in two different different areas. That's due to a
 
 ### UI labels for client-side widgets
 
+Labels related to client-side widgets are organized in a different way, according to the component structure of the user interface.
+
+
 |Language  |Resource File Folder | Status |
 |----------|---------------------|--------|
-|Dutch|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
-|Farsi|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|French|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Dutch|[javascripts/common/i18n/document/annotation/nls/nl](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
+|Farsi|[javascripts/common/i18n/document/annotation/nls/fa](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|French|[javascripts/common/i18n/document/annotation/nls/fr](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
 |German|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Greek|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Hebrew|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Italian|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Greek|[javascripts/common/i18n/document/annotation/nls/el](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Hebrew|[javascripts/common/i18n/document/annotation/nls/he](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
+|Italian|[javascripts/common/i18n/document/annotation/nls/it](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
 |Japanese|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
 |Spanish|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
 |Turkish|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
