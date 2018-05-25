@@ -42,7 +42,7 @@ Labels for client-side widgets are organized in a different way, according to th
 ```
 
 - The root folder for client-side language resource files is [app/assets/javascripts/common/i18n](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n)
-- Within that folder you will find (nested) subfolders corresponding to Recogito's UI different areas. E.g. the folder [document/annotation/nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) for the annotation area.
+- Within that folder you will find (nested) subfolders corresponding to Recogito's different areas. E.g. the folder [document/annotation/nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) for the annotation area.
 - The [nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) folder is (by convention of the localization framework we are using) the folder for the language resources. It contains:
   - One default (English) language resource file per component, e.g. [editor.js](https://github.com/pelagios/recogito2/blob/master/app/assets/javascripts/common/i18n/document/annotation/nls/editor.js)
   - One subfolders for each language, named by ISO language code, e.g. [de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de), [fa](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de), etc.
