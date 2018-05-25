@@ -2,6 +2,10 @@ The Recogito user interface is available in different languages. Translations ar
 
 When adding support for a new language, we usually create template files, pre-filled with the English labels, and then start to translate them. __If you want to help__ add support for a new translation, or fill gaps in an existing one, contributing via GitHub is easy!
 
+* [Fork](https://help.github.com/articles/fork-a-repo/) the recogito2 code repository to your GitHub account.
+* Add or edit language resource files in your fork
+* [Issue a pull request](https://help.github.com/articles/creating-a-pull-request/), so we can merge your additions back into the main repository.
+
 Language resource files reside in two different different areas. (That's due to a technical distinction between server-generated pages and client-side code, which require different translation mechanisms.)
 
 ### UI labels for (server-rendered) page components
