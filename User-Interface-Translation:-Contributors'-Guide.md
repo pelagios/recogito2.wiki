@@ -10,7 +10,11 @@ Language resource files reside in two different different areas. (That's due to 
 
 ### UI labels for server-rendered page components
 
-- [Dutch](https://github.com/pelagios/recogito2/blob/master/conf/messages.nl) - pretty complete, only minor gaps should arise as we extent the UI over time, adding new labels
+|Language  |Resource File | Status |
+|----------|--------------|--------|
+|Dutch     |[conf/messages.nl](https://github.com/pelagios/recogito2/blob/master/conf/messages.nl)| pretty complete, only minor gaps should arise as we extent the UI over time, adding new labels |
+
+
 - [Farsi](https://github.com/pelagios/recogito2/blob/master/conf/messages.fa)
 - [French](https://github.com/pelagios/recogito2/blob/master/conf/messages.fr)
 - [German](https://github.com/pelagios/recogito2/blob/master/conf/messages.de)
