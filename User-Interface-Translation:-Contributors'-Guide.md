@@ -1,4 +1,4 @@
-The Recogito user interface is available in different languages. Translations are based on __language resource files__. These are lists of labels that Recogito inserts into UI components, according to users' browser settings. 
+The Recogito user interface is available in different languages. Translations are based on __language resource files__. These are lists of labels that Recogito inserts into UI components, according to users' browser settings.
 
 When adding support for a new language, we usually create template files, pre-filled with the English labels, and then start to translate them. __If you want to help__ add support for a new translation, or fill gaps in an existing one, contributing via GitHub is easy!
 
@@ -30,25 +30,35 @@ Language resource files reside in two different different areas. That's due to a
 Labels for client-side widgets are organized in a different way, according to the component hierarchy of the user interface.
 
 - The root folder for client-side language resource files is [app/assets/javascripts/common/i18n](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n)
-- Within that folder you find (nested) subfolders for Recogito's different areas. E.g. [document/annotation/nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) for the annotation area. The last `nls` folder in the path is (by convention of the framework we are using) the folder which holds the resource files. 
+- Within that folder you will find (nested) subfolders corresponding to Recogito's UI different areas. E.g. the folder [document/annotation/nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) for the annotation area.
+- The [nls](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls) folder is (by convention of the localization framework we are using) the folder for the language resources. It contains:
+  - One default (English) language resource file per component, e.g. [editor.js](https://github.com/pelagios/recogito2/blob/master/app/assets/javascripts/common/i18n/document/annotation/nls/editor.js)
+  - One subfolders for each language, named by ISO language code, e.g. [de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de), [fa](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de), etc.
+- Within each language subfolder, you will find a similar file structure as on the level above, but for the corresponding language.
 
-by ISO language code. Within those folders, there are resource files, one for each specific component.
+Example file structure below:
 
-For example, the resource folder for the annotation area is located at
+```
+- app/assets/javascripts/common/i18n/document/annotation/nls
+   - /de
+      - editor.js # German labels
+   - /fa
+      - editor.js # Farsi labels
+   - /fr
+      - editor.js # French labels
 
-javascripts/common/i18n/docum
+   - editor.js    # Default English labels for the annotation editor component
+```
 
-|Language  |Resource File Folder | Status |
-|----------|---------------------|--------|
-|Dutch|[javascripts/common/i18n/document/annotation/nls/nl](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
-|Farsi|[javascripts/common/i18n/document/annotation/nls/fa](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|French|[javascripts/common/i18n/document/annotation/nls/fr](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|German|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Greek|[javascripts/common/i18n/document/annotation/nls/el](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Hebrew|[javascripts/common/i18n/document/annotation/nls/he](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Italian|[javascripts/common/i18n/document/annotation/nls/it](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Japanese|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-|Spanish|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|in progress|
-|Turkish|[javascripts/common/i18n/document/annotation/nls/de](https://github.com/pelagios/recogito2/tree/master/app/assets/javascripts/common/i18n/document/annotation/nls/de)|untranslated|
-
-
+|Language  | Status |
+|----------|--------|
+|Dutch|in progress|
+|Farsi|in progress|
+|French|in progress|
+|German|in progress|
+|Greek|untranslated|
+|Hebrew|untranslated|
+|Italian|in progress|
+|Japanese|untranslated|
+|Spanish|untranslated|
+|Turkish|untranslated|
