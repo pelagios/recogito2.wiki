@@ -58,4 +58,4 @@ Labels for client-side widgets are organized in a different way, according to th
 |Italian|in progress|
 |Japanese|untranslated|
 |Spanish|untranslated|
-|Turkish|untranslated|
+|Turkish|in progress|
