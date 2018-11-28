@@ -22,3 +22,8 @@ CREATE TABLE folder_association (
 -- Add readme column to user table
 ALTER TABLE "user" ADD COLUMN readme TEXT;
 ```
+
+Make sure your new tables have to correct owner (if necessary), e.g.
+```
+ALTER TABLE table OWNER TO owner;
+```
