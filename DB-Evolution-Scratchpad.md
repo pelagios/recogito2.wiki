@@ -1,8 +1,8 @@
 # Introduction of folders and readmes
 ```
 -- Drop previous (unused) folder tables and re-create
-DROP TABLE folder;
 DROP TABLE folder_association;
+DROP TABLE folder CASCADE;
 
 CREATE TABLE folder (
   id UUID PRIMARY KEY,
