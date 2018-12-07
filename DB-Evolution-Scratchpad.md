@@ -23,7 +23,27 @@ CREATE TABLE folder_association (
 ALTER TABLE "user" ADD COLUMN readme TEXT;
 ```
 
-Make sure your new tables have to correct owner (if necessary), e.g.
+# Revised task API
 ```
-ALTER TABLE table OWNER TO owner;
+DROP TABLE task;
+
+CREATE TABLE task (
+  id UUID PRIMARY KEY,
+  task_type TEXT NOT NULL,
+  class_name TEXT NOT NULL,
+  -- one ore more tasks belong to one job
+  job_id UUID NOT NULL,
+  -- some tasks run on specific documents and/or fileparts
+  document_id TEXT,
+  filepart_id UUID,
+  spawned_by TEXT,
+  spawned_at TIMESTAMP WITH TIME ZONE NOT NULL,
+  stopped_at TIMESTAMP WITH TIME ZONE,
+  -- all-purpose text field for holding results, exception message, etc.
+  stopped_with TEXT,
+  status TEXT NOT NULL DEFAULT 'PENDING',
+  progress INTEGER NOT NULL
+);
+CREATE INDEX idx_task_job_id ON task(job_id);
 ```
+
