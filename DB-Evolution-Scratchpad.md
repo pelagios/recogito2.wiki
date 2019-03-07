@@ -2,6 +2,7 @@
 ```
 ALTER TABLE folder ADD COLUMN public_visibility TEXT NOT NULL DEFAULT 'PRIVATE';
 ALTER TABLE folder ADD COLUMN public_access_level TEXT;
+ALTER TABLE sharing_policy ALTER COLUMN folder_id TYPE UUID USING null;
 ```
 
 # Introduction of folders and readmes
