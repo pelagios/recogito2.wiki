@@ -47,3 +47,8 @@ CREATE TABLE task (
 CREATE INDEX idx_task_job_id ON task(job_id);
 ```
 
+# Folder Sharing
+```
+ALTER TABLE folder ADD COLUMN public_visibility TEXT NOT NULL DEFAULT 'PRIVATE';
+ALTER TABLE folder ADD COLUMN public_access_level TEXT;
+```
