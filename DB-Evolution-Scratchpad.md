@@ -3,6 +3,10 @@
 ALTER TABLE folder ADD COLUMN public_visibility TEXT NOT NULL DEFAULT 'PRIVATE';
 ALTER TABLE folder ADD COLUMN public_access_level TEXT;
 ALTER TABLE sharing_policy ALTER COLUMN folder_id TYPE UUID USING null;
+
+-- DELETE FROM sharing_policy WHERE folder_id IS NOT NULL;
+ALTER TABLE sharing_policy ADD CONSTRAINT sharing_policy_folder_id_fkey FOREIGN KEY (folder_id) REFERENCES folder(id);
+ALTER TABLE sharing_policy ADD CONSTRAINT sharing_policy_document_id_fkey FOREIGN KEY (document_id) REFERENCES document(id);
 ```
 
 # Introduction of folders and readmes
