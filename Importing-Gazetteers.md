@@ -7,7 +7,7 @@ __Note:__ importing a gazetteer can take a while, and the Authority Management p
 Recogito supports upload of data files primarily in two formats: 
 
 1. [Pelagios Gazetteer Interconnection Format](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format)
-2. [Linked Places Format]https://github.com/LinkedPasts/linked-places) (__note:__ when uploading a Linked
+2. [Linked Places Format](https://github.com/LinkedPasts/linked-places) (__note:__ when uploading a Linked
    Places file, the file currently needs to contain the string "lpf" in its name, in order for Recogito to
    pick the proper import crosswalk)
 
