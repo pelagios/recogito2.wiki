@@ -1,6 +1,6 @@
 In order to use geo-annotation functionality, you need to import one or more gazetteers via the __Authority Management__ page, located at [/admin/authorities](http://localhost:9000/admin/authorities). Log in as a user with administrator privileges to access this page (e.g. the initial 'recogito' user).
 
-___Note:__ importing a gazetteer can take a while, and the Authority Management page doesn't currently show import progress. For the time being, you can track progress by manually refreshing the page.
+__Note:__ importing a gazetteer can take a while, and the Authority Management page doesn't currently show import progress. For the time being, you can track progress by manually refreshing the page.
 
 ## Where to find gazetteer data files
 
