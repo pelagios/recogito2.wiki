@@ -1,3 +1,9 @@
+# Document cloning (May 22, 2019)
+
+```
+ALTER TABLE document ADD COLUMN cloned_from TEXT ;
+```
+
 # Folder Sharing
 ```
 ALTER TABLE folder ADD COLUMN public_visibility TEXT NOT NULL DEFAULT 'PRIVATE';
